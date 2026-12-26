@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 482" width="1200" height="482" role="img" aria-labelledby="title description">
+  <title id="title">ElementShot selection and clipboard preview</title>
+  <desc id="description">A cyan outline selects the Export PNG button in a sample window. The pasted image contains just the button.</desc>
+  <defs>
+    <linearGradient id="back" x2="1" y2="0.65">
+      <stop stop-color="#122038"/><stop offset="0.48" stop-color="#0b1224"/><stop offset="1" stop-color="#17223f"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#2162b0" stop-opacity=".46"/><stop offset="1" stop-color="#1356a4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mountain" x1="0" x2=".7" y1="0" y2="1">
+      <stop stop-color="#5aebeb"/><stop offset="1" stop-color="#5e57ff"/>
+    </linearGradient>
+    <linearGradient id="cta" x2=".1" y2="1">
+      <stop stop-color="#7168ff"/><stop offset="1" stop-color="#5342e8"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#9cc5ff" opacity=".17"/>
+    </pattern>
+    <pattern id="checks" width="32" height="32" patternUnits="userSpaceOnUse">
+      <rect width="32" height="32" fill="#202c43"/>
+      <path d="M0 0h16v16H0zM16 16h16v16H16z" fill="#26324a"/>
+    </pattern>
+    <g id="button">
+      <rect width="208" height="56" fill="#fff"/>
+      <rect width="208" height="56" rx="12" fill="url(#cta)"/>
+      <path d="M39 16v16m-7-7 7 7 7-7M28 33v5h22v-5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="66" y="35" font-size="21" font-weight="600" fill="white">Export PNG</text>
+    </g>
+    <clipPath id="frame"><rect width="1200" height="482" rx="24"/></clipPath>
+  </defs>
+  <g font-family="Helvetica Neue,Arial,sans-serif" clip-path="url(#frame)">
+    <rect width="1200" height="482" fill="url(#back)"/>
+    <ellipse cx="457" cy="471" rx="622" ry="387" fill="url(#halo)"/>
+    <rect width="1200" height="482" fill="url(#grid)"/>
+    <g font-size="16" font-weight="700" letter-spacing="3">
+      <text x="61" y="63" fill="#7cebff">SELECTION</text>
+      <text x="754" y="63" fill="#91f1cf">CLIPBOARD</text>
+    </g>
+    <g transform="translate(60 94)">
+      <rect y="13" width="568" height="330" rx="21" fill="#00091b" opacity=".37"/>
+      <rect width="568" height="330" rx="21" fill="#fff"/>
+      <path d="M0 54h568" stroke="#d9e1eb" stroke-width="1.5"/>
+      <circle cx="28" cy="27" r="7" fill="#ff605a"/><circle cx="51" cy="27" r="7" fill="#ffc143"/><circle cx="74" cy="27" r="7" fill="#37d27e"/>
+      <text x="284" y="34" text-anchor="middle" fill="#3c4659" font-size="18" font-weight="600">Export image</text>
+      <g transform="translate(34 87)">
+        <rect width="108" height="98" rx="14" fill="url(#mountain)"/>
+        <circle cx="79" cy="24" r="10" fill="#fff6c1"/>
+        <path d="M0 71 35 33 65 64 79 53 108 80v4q0 14-14 14H14Q0 98 0 84Z" fill="#d5fbff"/>
+        <path d="m27 98 31-37 12 11 15-12 23 19v5q0 14-14 14Z" fill="#a2c6fc"/>
+      </g>
+      <text x="166" y="119" font-size="25" font-weight="700" fill="#18243c">Summit.png</text>
+      <text x="166" y="153" font-size="19" fill="#64718a">1600 × 1200 px</text>
+      <path d="M34 211h500" stroke="#d9e1eb" stroke-width="1.5"/>
+      <rect x="177" y="239" width="128" height="56" rx="12" fill="#ecf1f8"/>
+      <text x="241" y="274" font-size="21" font-weight="500" text-anchor="middle" fill="#26334d">Cancel</text>
+      <rect width="568" height="330" rx="21" fill="#091629" opacity=".41"/>
+      <use xlink:href="#button" x="326" y="239"/>
+      <rect x="324.5" y="237.5" width="211" height="59" stroke="#00eaff" stroke-width="3" fill="none"/>
+      <rect x="339" y="181" width="182" height="42" rx="10" fill="#101321" opacity=".96"/>
+      <text x="430" y="208" text-anchor="middle" font-size="16" font-weight="600" fill="#fff">416 × 112 px · 1/3</text>
+      <path d="M496 279v45l11-11 9 19 9-5-9-18 17-1Z" stroke="#fff" stroke-width="3" stroke-linejoin="round" fill="#101b33"/>
+    </g>
+    <g fill="none" stroke="#96dfff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M658 259h57m-13-13 13 13-13 13"/>
+    </g>
+    <g transform="translate(752 94)">
+      <rect y="13" width="388" height="330" rx="21" fill="#00091b" opacity=".37"/>
+      <rect width="388" height="330" rx="21" fill="url(#checks)" stroke="#425577" stroke-width="1.5"/>
+      <use xlink:href="#button" x="90" y="137"/>
+    </g>
+  </g>
+</svg>
